@@ -14,6 +14,23 @@ coverage/
 *.p12
 data/
 
+# Only the bundled regression fixtures and their notices belong in data/.
+!/data/
+/data/**
+!/data/mixed-corpus/
+!/data/mixed-corpus/README.md
+!/data/mixed-corpus/smoke/
+!/data/mixed-corpus/core/
+!/data/mixed-corpus/expanded/
+!/data/mixed-corpus/*/manifest.json
+!/data/mixed-corpus/*/documents.jsonl
+!/data/mixed-corpus/*/questions.jsonl
+!/data/mixed-corpus/*/gold.jsonl
+!/data/mixed-corpus/*/updates/
+!/data/mixed-corpus/*/updates/documents.jsonl
+!/data/mixed-corpus/*/updates/gold.jsonl
+!/data/mixed-corpus/*/updates/seeds.jsonl
+
 # Local datasets and per-environment reports
 /datasets/
 /benchmarks/model-results/Env-*.md

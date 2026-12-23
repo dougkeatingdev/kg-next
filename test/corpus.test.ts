@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { compact, materialize, measure, memoryCase, musicCase } from "../scripts/corpus";
 import { openDatabase } from "../src/database";
 import { Documents } from "../src/ingestion";
@@ -91,9 +91,9 @@ test("keeps both hops and three distractors with the original paragraph numbers"
   expect(await measure("x".repeat(12_001))).toEqual({ calls: 2, chars: 12_001, inputChars: 12_513 });
 });
 
-// The source datasets and generated outputs are local. Exercise the built corpus when present.
+// The smoke, core and expanded fixtures are bundled with the repository.
 const root = "data/mixed-corpus/";
-test.skipIf(!existsSync(root + "expanded/manifest.json"))(
+test(
   "all three tiers share extraction work and identify new confirmation cases",
   async () => {
     const read = (path: string) => readFileSync(root + path, "utf8");

@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { emergeCases } from "../scripts/emerge";
@@ -78,7 +78,7 @@ test("validates nested seed commands and their scope", async () => {
 });
 
 for (const tier of tiers) {
-  test.skipIf(!existsSync(`data/mixed-corpus/${tier}/documents.jsonl`))(
+  test(
     `loads assembled ${tier}`,
     async () => {
       const cases = await loadTier(tier);

@@ -201,7 +201,7 @@ Restore the data into isolation with the **same current manifest configured befo
 
 ## Build and verification
 
-Run the offline checks from the project root after installation. A fresh clone skips tests that require the optional local corpus.
+Run the offline checks from the project root after installation. All three [curated benchmark tiers](data/mixed-corpus/README.md) are included, so the complete test suite runs without downloading the raw datasets.
 
 ```powershell
 bun run check
@@ -216,7 +216,7 @@ The smoke test copies the executable to an isolated temporary directory, checks 
 
 ### Optional benchmarks
 
-Follow the [mixed regression corpus guide](benchmarks/Mixed-Corpus.md) to supply the external datasets and run `bun --no-env-file scripts/corpus.ts`. It prepares nested smoke, core and expanded runs for MuSiQue, LongMemEval and EMERGE without provider calls.
+The [mixed regression corpus guide](benchmarks/Mixed-Corpus.md) explains the smoke, core and expanded tiers for MuSiQue, LongMemEval and EMERGE. Only rebuilding the fixtures requires the external source datasets.
 
 Run `bun --no-env-file scripts/preprocess.ts` to compare extraction workloads on the assembled tiers. The [preprocessing guide](benchmarks/Preprocessing.md) covers the offline timing results, bounded OpenRouter comparison and checkpoint replay.
 

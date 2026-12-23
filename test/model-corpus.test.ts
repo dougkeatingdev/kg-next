@@ -1,15 +1,12 @@
 import { expect, test } from "bun:test";
 import { loadWorkload } from "../scripts/model-eval/corpus";
-import { existsSync } from "node:fs";
-
-const withCorpus = test.skipIf(!existsSync("data/mixed-corpus/expanded/documents.jsonl"));
 
 for (const [tier, count, triples] of [
   ["smoke", 13, 3],
   ["core", 40, 8],
   ["expanded", 68, 16],
 ] as const) {
-  withCorpus(tier + " keeps gold separate from model inputs", async () => {
+  test(tier + " keeps gold separate from model inputs", async () => {
     const { qa, updates, gold, deprecated } = await loadWorkload(tier);
     expect(qa).toHaveLength(count);
     expect(gold.size).toBe(count);
@@ -29,7 +26,7 @@ for (const [tier, count, triples] of [
   });
 }
 
-withCorpus("smoke uses positional evidence and readable existing triples", async () => {
+test("smoke uses positional evidence and readable existing triples", async () => {
   const { qa, gold, updates, deprecated } = await loadWorkload("smoke", "new");
   expect(qa).toHaveLength(13);
   expect(gold.get("mix_03f3584c3fdabd01")?.relevant).toEqual([1, 2, 5]);
@@ -39,7 +36,7 @@ withCorpus("smoke uses positional evidence and readable existing triples", async
   expect([...deprecated.values()].filter((v) => !v)).toHaveLength(2);
 });
 
-withCorpus("expanded confirmation excludes prior scopes and strict removes shared bridges", async () => {
+test("expanded confirmation excludes prior scopes and strict removes shared bridges", async () => {
   const core = await loadWorkload("core");
   const fresh = await loadWorkload("expanded", "new");
   const strict = await loadWorkload("expanded", "strict");

@@ -10,14 +10,17 @@ Start with **smoke** for pipeline checks. Use **core** for quick comparisons whi
 
 Use the [preprocessing benchmark](Preprocessing.md) to compare the original windows with larger slices, reuse successful chunks and replay completed drafts without provider calls.
 
-## Build from the project root
+## Use the bundled corpus
+
+A fresh clone includes [smoke](../data/mixed-corpus/smoke/), [core](../data/mixed-corpus/core/) and [expanded](../data/mixed-corpus/expanded/). Each tier contains a manifest, question and document records, answer keys and graph update fixtures. See [dataset sources and license notices](../data/mixed-corpus/README.md). Validate the corpus from the project root after installing dependencies.
 
 ```powershell
-bun --no-env-file scripts/corpus.ts
-bun --no-env-file test test/corpus.test.ts
+bun --no-env-file test ./test/corpus.test.ts ./test/model-corpus.test.ts
 ```
 
-The optional positional argument replaces the default dataset root `../kg-datasets/data`. The two inputs are `musique/musique_ans_v1.0_dev.jsonl` and `longmemeval/longmemeval_s_cleaned.json`. The [core EMERGE sample](emerge-sample.jsonl) and [additional passages](emerge-expanded.jsonl) are pinned in this project. Generated files live under `data/mixed-corpus/{smoke,core,expanded}/` and are ignored by Git. Rebuilding replaces those files. Each manifest records input hashes, coverage, IDs and chunk counts.
+### Optional rebuild
+
+Run `bun --no-env-file scripts/corpus.ts` to replace the tracked fixtures in `data/mixed-corpus/{smoke,core,expanded}/`. The optional positional argument replaces the default dataset root `../kg-datasets/data`. The two external inputs are `musique/musique_ans_v1.0_dev.jsonl` and `longmemeval/longmemeval_s_cleaned.json`. The [core EMERGE sample](emerge-sample.jsonl) and [additional passages](emerge-expanded.jsonl) are pinned in this project. Each manifest records input hashes, coverage, IDs and chunk counts. Review the diff after a rebuild.
 
 Each tier's JSONL files are exact prefixes of the next tier's files. Reuse stored stages with the same provider, chunking, and catalog to expand from smoke to core in **52 additional extraction calls** and core to expanded in **53 more**. Use fresh graphs to benchmark a changed extractor. Reusing stages would measure cached results.
 

@@ -1,0 +1,1079 @@
+{
+  "tier": "expanded",
+  "inputs": [
+    {
+      "path": "musique/musique_ans_v1.0_dev.jsonl",
+      "sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+      "rows": 2417
+    },
+    {
+      "path": "longmemeval/longmemeval_s_cleaned.json",
+      "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+      "rows": 500
+    },
+    {
+      "path": "benchmarks/emerge-sample.jsonl",
+      "sha256": "39e981a85952c063e46f4bfc0a9e89e62d2335ffedf6ddb380593a90d939f241",
+      "rows": 8
+    },
+    {
+      "path": "benchmarks/emerge-expanded.jsonl",
+      "sha256": "fc9a1d54ef99e5c0b7e8f7d84b0ac2857063dab05d1785a13acf5991ffaf4aaf",
+      "rows": 4
+    }
+  ],
+  "settings": {
+    "chunkSize": 12000,
+    "overlap": 512
+  },
+  "summary": {
+    "questions": 68,
+    "abstentions": 8,
+    "compact": {
+      "calls": 112,
+      "chars": 765189,
+      "inputChars": 787717
+    },
+    "full": {
+      "calls": 1719,
+      "chars": 19081367,
+      "inputChars": 19897495
+    },
+    "updatePassages": 12,
+    "updateCost": {
+      "calls": 12,
+      "chars": 2526,
+      "inputChars": 2526
+    },
+    "combined": {
+      "calls": 124,
+      "chars": 767715,
+      "inputChars": 790243
+    },
+    "estimatedSourceTokens": 197561
+  },
+  "confirmation": {
+    "questionScopes": [
+      "mix_0181099e74240bb3",
+      "mix_0321e954d8b8ab67",
+      "mix_1bf5b27655b81990",
+      "mix_23c5b0cd7f872b20",
+      "mix_29a301c4713aff46",
+      "mix_381c31c9e0af5e46",
+      "mix_39519432439835f0",
+      "mix_3c38026eae64617a",
+      "mix_3c7249d3fe2c4769",
+      "mix_4c967d0f9145b642",
+      "mix_5532999207f7e416",
+      "mix_6b9c8fc81f3c3e1f",
+      "mix_71d168eebcde693c",
+      "mix_7c9627049ea333b5",
+      "mix_906f5fcf7d4f602c",
+      "mix_93571e49f2f923ae",
+      "mix_a5c49a33eb6ab2b6",
+      "mix_ac58c67e289d98f9",
+      "mix_bd18559b99f77d69",
+      "mix_c51d0c71d9b18f59",
+      "mix_c8644e70136f640a",
+      "mix_cb87b29eb3c8681b",
+      "mix_e40a916554baa8a0",
+      "mix_e70761142acee215",
+      "mix_f306c93bef50af92",
+      "mix_f8096b263afc3b19",
+      "mix_fb4c03ee86a63de0",
+      "mix_ffbcde883e3569dc"
+    ],
+    "updateScopes": [
+      "update_54722086802e24f1",
+      "update_9003d21418f5bec4",
+      "update_e00a0927ebeb90b5",
+      "update_727f4775e99f36b2"
+    ],
+    "sharedBridgeScopes": [
+      "mix_7c9627049ea333b5",
+      "mix_fb4c03ee86a63de0"
+    ],
+    "additionalCalls": 53
+  },
+  "coverage": [
+    {
+      "dataset": "musique",
+      "type": "2hop",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "musique",
+      "type": "3hop1",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "musique",
+      "type": "3hop2",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "musique",
+      "type": "4hop1",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "musique",
+      "type": "4hop2",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "musique",
+      "type": "4hop3",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "single-session-user",
+      "answerable": 5,
+      "abstentions": 2
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "single-session-assistant",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "single-session-preference",
+      "answerable": 5,
+      "abstentions": 0
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "multi-session",
+      "answerable": 5,
+      "abstentions": 2
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "knowledge-update",
+      "answerable": 5,
+      "abstentions": 2
+    },
+    {
+      "dataset": "longmemeval",
+      "type": "temporal-reasoning",
+      "answerable": 5,
+      "abstentions": 2
+    }
+  ],
+  "updateCoverage": [
+    {
+      "operation": "Exists",
+      "passages": 6,
+      "targets": 10
+    },
+    {
+      "operation": "Add",
+      "passages": 5,
+      "targets": 5
+    },
+    {
+      "operation": "Mint+Add",
+      "passages": 5,
+      "targets": 6
+    },
+    {
+      "operation": "Infer",
+      "passages": 5,
+      "targets": 7
+    },
+    {
+      "operation": "Deprecate",
+      "passages": 5,
+      "targets": 6
+    }
+  ],
+  "updates": [
+    {
+      "scope": "update_6d11a1e7a9844328",
+      "id": "xs6bCydy1K",
+      "snapshot": "2022-01-01"
+    },
+    {
+      "scope": "update_a5b15734615c6a13",
+      "id": "-9RY0PVaVJ",
+      "snapshot": "2025-01-01"
+    },
+    {
+      "scope": "update_411b184f03949ba2",
+      "id": "E1bSbjP6SR",
+      "snapshot": "2019-01-01"
+    },
+    {
+      "scope": "update_e34c0659ea4ef06d",
+      "id": "zDFNR0i-VT",
+      "snapshot": "2020-01-01"
+    },
+    {
+      "scope": "update_de80061740c99152",
+      "id": "2adPOw3aWf",
+      "snapshot": "2020-01-01"
+    },
+    {
+      "scope": "update_3a7bde1c1226be7d",
+      "id": "0gNWQ8U1aD",
+      "snapshot": "2021-01-01"
+    },
+    {
+      "scope": "update_744c63f398d86280",
+      "id": "nviNvTQxFn",
+      "snapshot": "2023-01-01"
+    },
+    {
+      "scope": "update_e424a5332292f954",
+      "id": "AGorsrCqNa",
+      "snapshot": "2024-01-01"
+    },
+    {
+      "scope": "update_54722086802e24f1",
+      "id": "E-Ekd8vJ9p",
+      "snapshot": "2020-01-01"
+    },
+    {
+      "scope": "update_9003d21418f5bec4",
+      "id": "qP89h6SuuW",
+      "snapshot": "2022-01-01"
+    },
+    {
+      "scope": "update_e00a0927ebeb90b5",
+      "id": "E-hlu3LdmS",
+      "snapshot": "2022-01-01"
+    },
+    {
+      "scope": "update_727f4775e99f36b2",
+      "id": "CC6jw77B87",
+      "snapshot": "2019-01-01"
+    }
+  ],
+  "cases": [
+    {
+      "scope": "mix_03f3584c3fdabd01",
+      "dataset": "musique",
+      "id": "3hop1__365934_87694_64412",
+      "type": "3hop1",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1448,
+      "chars": 1448
+    },
+    {
+      "scope": "mix_1096904b049ddcf1",
+      "dataset": "longmemeval",
+      "id": "b6025781",
+      "type": "single-session-preference",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 14861,
+      "chars": 14349
+    },
+    {
+      "scope": "mix_1098a3c4e6fe4c04",
+      "dataset": "longmemeval",
+      "id": "8077ef71",
+      "type": "temporal-reasoning",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 10045,
+      "chars": 10045
+    },
+    {
+      "scope": "mix_114c6685912cb49c",
+      "dataset": "longmemeval",
+      "id": "ceb54acb",
+      "type": "single-session-assistant",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 2499,
+      "chars": 2499
+    },
+    {
+      "scope": "mix_1699a037fbeac0ed",
+      "dataset": "musique",
+      "id": "2hop__95970_456836",
+      "type": "2hop",
+      "abstain": false,
+      "units": 5,
+      "references": 2,
+      "calls": 1,
+      "inputChars": 855,
+      "chars": 855
+    },
+    {
+      "scope": "mix_3c7247f3611e70b1",
+      "dataset": "musique",
+      "id": "4hop3__130276_29339_508306_70744",
+      "type": "4hop3",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2058,
+      "chars": 2058
+    },
+    {
+      "scope": "mix_5ac3b4c05e9a60b6",
+      "dataset": "longmemeval",
+      "id": "9aaed6a3",
+      "type": "multi-session",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 2,
+      "inputChars": 14075,
+      "chars": 13563
+    },
+    {
+      "scope": "mix_5eca9b4c54c50e41",
+      "dataset": "musique",
+      "id": "4hop1__130480_53706_795904_580996",
+      "type": "4hop1",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 1734,
+      "chars": 1734
+    },
+    {
+      "scope": "mix_62b593994765b424",
+      "dataset": "musique",
+      "id": "3hop2__792915_223623_162182",
+      "type": "3hop2",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1309,
+      "chars": 1309
+    },
+    {
+      "scope": "mix_80b702b943cea488",
+      "dataset": "musique",
+      "id": "4hop2__161602_474028_88460_21063",
+      "type": "4hop2",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 1846,
+      "chars": 1846
+    },
+    {
+      "scope": "mix_b4814037c3e39ba9",
+      "dataset": "longmemeval",
+      "id": "0f05491a",
+      "type": "knowledge-update",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 2,
+      "inputChars": 20550,
+      "chars": 20038
+    },
+    {
+      "scope": "mix_bd5c8f3bb34af266",
+      "dataset": "longmemeval",
+      "id": "f4f1d8a4_abs",
+      "type": "single-session-user",
+      "abstain": true,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 15036,
+      "chars": 14524
+    },
+    {
+      "scope": "mix_feb565e838303855",
+      "dataset": "longmemeval",
+      "id": "66f24dbb",
+      "type": "single-session-user",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 6754,
+      "chars": 6754
+    },
+    {
+      "scope": "mix_0048c9e6fd3364e3",
+      "dataset": "musique",
+      "id": "2hop__126306_396277",
+      "type": "2hop",
+      "abstain": false,
+      "units": 5,
+      "references": 2,
+      "calls": 1,
+      "inputChars": 929,
+      "chars": 929
+    },
+    {
+      "scope": "mix_17c56e61cb599801",
+      "dataset": "longmemeval",
+      "id": "efc3f7c2",
+      "type": "multi-session",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 2,
+      "inputChars": 16232,
+      "chars": 15720
+    },
+    {
+      "scope": "mix_1f26db03e54347ba",
+      "dataset": "musique",
+      "id": "3hop2__140194_49541_51068",
+      "type": "3hop2",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1694,
+      "chars": 1694
+    },
+    {
+      "scope": "mix_203d7409e7a856d8",
+      "dataset": "musique",
+      "id": "3hop1__145427_106426_157788",
+      "type": "3hop1",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1577,
+      "chars": 1577
+    },
+    {
+      "scope": "mix_21aa013ceba16014",
+      "dataset": "musique",
+      "id": "4hop3__152056_698586_91248_54362",
+      "type": "4hop3",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2295,
+      "chars": 2295
+    },
+    {
+      "scope": "mix_286648aaa1f935bf",
+      "dataset": "longmemeval",
+      "id": "a89d7624",
+      "type": "single-session-preference",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 16540,
+      "chars": 16028
+    },
+    {
+      "scope": "mix_513134528f5645ae",
+      "dataset": "longmemeval",
+      "id": "1903aded",
+      "type": "single-session-assistant",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 2824,
+      "chars": 2824
+    },
+    {
+      "scope": "mix_590e5463b3c44136",
+      "dataset": "musique",
+      "id": "4hop1__767417_624859_355213_203322",
+      "type": "4hop1",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 1875,
+      "chars": 1875
+    },
+    {
+      "scope": "mix_5e836cb07e3ac78b",
+      "dataset": "longmemeval",
+      "id": "3d86fd0a",
+      "type": "single-session-user",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 9765,
+      "chars": 9765
+    },
+    {
+      "scope": "mix_611fb21830ce3b95",
+      "dataset": "musique",
+      "id": "4hop2__9988_729371_70784_79935",
+      "type": "4hop2",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2953,
+      "chars": 2953
+    },
+    {
+      "scope": "mix_7356c5a667de5526",
+      "dataset": "longmemeval",
+      "id": "6aeb4375",
+      "type": "knowledge-update",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 24723,
+      "chars": 23699
+    },
+    {
+      "scope": "mix_79a24bb8d6e86efb",
+      "dataset": "musique",
+      "id": "4hop2__103790_39078_8987_8529",
+      "type": "4hop2",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2177,
+      "chars": 2177
+    },
+    {
+      "scope": "mix_79c03f1433ac272d",
+      "dataset": "longmemeval",
+      "id": "gpt4_f49edff3",
+      "type": "temporal-reasoning",
+      "abstain": false,
+      "units": 5,
+      "references": 3,
+      "calls": 4,
+      "inputChars": 38422,
+      "chars": 36886
+    },
+    {
+      "scope": "mix_8b3d2113b7865f3f",
+      "dataset": "longmemeval",
+      "id": "2311e44b_abs",
+      "type": "multi-session",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 25700,
+      "chars": 24676
+    },
+    {
+      "scope": "mix_94b54b0951207235",
+      "dataset": "longmemeval",
+      "id": "95228167",
+      "type": "single-session-preference",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 16919,
+      "chars": 16407
+    },
+    {
+      "scope": "mix_af37ea6f3c5fb187",
+      "dataset": "longmemeval",
+      "id": "c8090214_abs",
+      "type": "temporal-reasoning",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 32364,
+      "chars": 31340
+    },
+    {
+      "scope": "mix_c4f179c39e5bca61",
+      "dataset": "musique",
+      "id": "2hop__822965_165304",
+      "type": "2hop",
+      "abstain": false,
+      "units": 5,
+      "references": 2,
+      "calls": 1,
+      "inputChars": 930,
+      "chars": 930
+    },
+    {
+      "scope": "mix_c9231581439e4144",
+      "dataset": "longmemeval",
+      "id": "gpt4_ec93e27f",
+      "type": "temporal-reasoning",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 25825,
+      "chars": 24801
+    },
+    {
+      "scope": "mix_d670843d5a526914",
+      "dataset": "longmemeval",
+      "id": "8cf51dda",
+      "type": "single-session-assistant",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 3826,
+      "chars": 3826
+    },
+    {
+      "scope": "mix_d996673f6e34f678",
+      "dataset": "musique",
+      "id": "3hop2__131820_132454_61019",
+      "type": "3hop2",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1773,
+      "chars": 1773
+    },
+    {
+      "scope": "mix_da24c1ee70c26de2",
+      "dataset": "longmemeval",
+      "id": "caf9ead2",
+      "type": "single-session-user",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 10205,
+      "chars": 10205
+    },
+    {
+      "scope": "mix_dac50914b1b072d5",
+      "dataset": "longmemeval",
+      "id": "a9f6b44c",
+      "type": "multi-session",
+      "abstain": false,
+      "units": 5,
+      "references": 3,
+      "calls": 3,
+      "inputChars": 33001,
+      "chars": 31977
+    },
+    {
+      "scope": "mix_e91270b0131b13c1",
+      "dataset": "musique",
+      "id": "4hop1__814776_378185_282674_759393",
+      "type": "4hop1",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 1799,
+      "chars": 1799
+    },
+    {
+      "scope": "mix_f232d69608ef0cc6",
+      "dataset": "musique",
+      "id": "3hop1__307152_400692_51423",
+      "type": "3hop1",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1494,
+      "chars": 1494
+    },
+    {
+      "scope": "mix_f384d0fc742d5924",
+      "dataset": "musique",
+      "id": "4hop3__719125_132409_371500_35031",
+      "type": "4hop3",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2137,
+      "chars": 2137
+    },
+    {
+      "scope": "mix_f5ef6f41044b8d49",
+      "dataset": "longmemeval",
+      "id": "4b24c848",
+      "type": "knowledge-update",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 2,
+      "inputChars": 22838,
+      "chars": 22326
+    },
+    {
+      "scope": "mix_f6e24b8b7e188514",
+      "dataset": "longmemeval",
+      "id": "2133c1b5_abs",
+      "type": "knowledge-update",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 26947,
+      "chars": 25923
+    },
+    {
+      "scope": "mix_0181099e74240bb3",
+      "dataset": "musique",
+      "id": "4hop3__316459_41402_146281_13584",
+      "type": "4hop3",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2995,
+      "chars": 2995
+    },
+    {
+      "scope": "mix_0321e954d8b8ab67",
+      "dataset": "longmemeval",
+      "id": "0862e8bf_abs",
+      "type": "single-session-user",
+      "abstain": true,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 16699,
+      "chars": 16187
+    },
+    {
+      "scope": "mix_1bf5b27655b81990",
+      "dataset": "longmemeval",
+      "id": "3e321797",
+      "type": "single-session-assistant",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 4207,
+      "chars": 4207
+    },
+    {
+      "scope": "mix_23c5b0cd7f872b20",
+      "dataset": "longmemeval",
+      "id": "1d4e3b97",
+      "type": "single-session-preference",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 18184,
+      "chars": 17672
+    },
+    {
+      "scope": "mix_29a301c4713aff46",
+      "dataset": "musique",
+      "id": "4hop1__567737_141375_458768_33637",
+      "type": "4hop1",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 1905,
+      "chars": 1905
+    },
+    {
+      "scope": "mix_381c31c9e0af5e46",
+      "dataset": "musique",
+      "id": "3hop2__6989_37759_74563",
+      "type": "3hop2",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 2034,
+      "chars": 2034
+    },
+    {
+      "scope": "mix_39519432439835f0",
+      "dataset": "longmemeval",
+      "id": "4fd1909e",
+      "type": "single-session-user",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 11493,
+      "chars": 11493
+    },
+    {
+      "scope": "mix_3c38026eae64617a",
+      "dataset": "longmemeval",
+      "id": "982b5123_abs",
+      "type": "temporal-reasoning",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 33040,
+      "chars": 32016
+    },
+    {
+      "scope": "mix_3c7249d3fe2c4769",
+      "dataset": "musique",
+      "id": "3hop1__71549_486583_84283",
+      "type": "3hop1",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1608,
+      "chars": 1608
+    },
+    {
+      "scope": "mix_4c967d0f9145b642",
+      "dataset": "musique",
+      "id": "3hop2__69814_76873_64554",
+      "type": "3hop2",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1982,
+      "chars": 1982
+    },
+    {
+      "scope": "mix_5532999207f7e416",
+      "dataset": "longmemeval",
+      "id": "58bf7951",
+      "type": "single-session-user",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 11630,
+      "chars": 11630
+    },
+    {
+      "scope": "mix_6b9c8fc81f3c3e1f",
+      "dataset": "musique",
+      "id": "3hop1__312146_720914_27537",
+      "type": "3hop1",
+      "abstain": false,
+      "units": 6,
+      "references": 3,
+      "calls": 1,
+      "inputChars": 1622,
+      "chars": 1622
+    },
+    {
+      "scope": "mix_71d168eebcde693c",
+      "dataset": "musique",
+      "id": "4hop3__800262_466199_695123_72134",
+      "type": "4hop3",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2799,
+      "chars": 2799
+    },
+    {
+      "scope": "mix_7c9627049ea333b5",
+      "dataset": "musique",
+      "id": "4hop2__71753_648517_70784_61381",
+      "type": "4hop2",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 3917,
+      "chars": 3917
+    },
+    {
+      "scope": "mix_906f5fcf7d4f602c",
+      "dataset": "musique",
+      "id": "2hop__496732_658428",
+      "type": "2hop",
+      "abstain": false,
+      "units": 5,
+      "references": 2,
+      "calls": 1,
+      "inputChars": 951,
+      "chars": 951
+    },
+    {
+      "scope": "mix_93571e49f2f923ae",
+      "dataset": "longmemeval",
+      "id": "d6233ab6",
+      "type": "single-session-preference",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 2,
+      "inputChars": 17201,
+      "chars": 16689
+    },
+    {
+      "scope": "mix_a5c49a33eb6ab2b6",
+      "dataset": "longmemeval",
+      "id": "6071bd76",
+      "type": "knowledge-update",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 24954,
+      "chars": 23930
+    },
+    {
+      "scope": "mix_ac58c67e289d98f9",
+      "dataset": "longmemeval",
+      "id": "b6019101",
+      "type": "knowledge-update",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 25409,
+      "chars": 24385
+    },
+    {
+      "scope": "mix_bd18559b99f77d69",
+      "dataset": "musique",
+      "id": "2hop__390947_232243",
+      "type": "2hop",
+      "abstain": false,
+      "units": 5,
+      "references": 2,
+      "calls": 1,
+      "inputChars": 942,
+      "chars": 942
+    },
+    {
+      "scope": "mix_c51d0c71d9b18f59",
+      "dataset": "longmemeval",
+      "id": "4bc144e2",
+      "type": "multi-session",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 2,
+      "inputChars": 18892,
+      "chars": 18380
+    },
+    {
+      "scope": "mix_c8644e70136f640a",
+      "dataset": "longmemeval",
+      "id": "gpt4_68e94287",
+      "type": "temporal-reasoning",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 29346,
+      "chars": 28322
+    },
+    {
+      "scope": "mix_cb87b29eb3c8681b",
+      "dataset": "longmemeval",
+      "id": "dcfa8644",
+      "type": "temporal-reasoning",
+      "abstain": false,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 29900,
+      "chars": 28876
+    },
+    {
+      "scope": "mix_e40a916554baa8a0",
+      "dataset": "longmemeval",
+      "id": "09ba9854_abs",
+      "type": "multi-session",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 26201,
+      "chars": 25177
+    },
+    {
+      "scope": "mix_e70761142acee215",
+      "dataset": "longmemeval",
+      "id": "bf659f65",
+      "type": "multi-session",
+      "abstain": false,
+      "units": 5,
+      "references": 3,
+      "calls": 4,
+      "inputChars": 41221,
+      "chars": 39685
+    },
+    {
+      "scope": "mix_f306c93bef50af92",
+      "dataset": "musique",
+      "id": "4hop1__129682_59747_211319_557671",
+      "type": "4hop1",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2022,
+      "chars": 2022
+    },
+    {
+      "scope": "mix_f8096b263afc3b19",
+      "dataset": "longmemeval",
+      "id": "031748ae_abs",
+      "type": "knowledge-update",
+      "abstain": true,
+      "units": 4,
+      "references": 2,
+      "calls": 3,
+      "inputChars": 28212,
+      "chars": 27188
+    },
+    {
+      "scope": "mix_fb4c03ee86a63de0",
+      "dataset": "musique",
+      "id": "4hop2__160585_14670_8987_8974",
+      "type": "4hop2",
+      "abstain": false,
+      "units": 7,
+      "references": 4,
+      "calls": 1,
+      "inputChars": 2795,
+      "chars": 2795
+    },
+    {
+      "scope": "mix_ffbcde883e3569dc",
+      "dataset": "longmemeval",
+      "id": "e982271f",
+      "type": "single-session-assistant",
+      "abstain": false,
+      "units": 3,
+      "references": 1,
+      "calls": 1,
+      "inputChars": 4722,
+      "chars": 4722
+    }
+  ]
+}

@@ -1,5 +1,4 @@
 import { afterEach, beforeEach, expect, test } from "bun:test";
-import { existsSync } from "node:fs";
 import { mkdtemp, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -215,7 +214,7 @@ test("Mastra requests have a hard HTTP cap and report measured provider usage on
   expect(count()).toBe(1);
 });
 
-test.skipIf(!existsSync("data/mixed-corpus/smoke/documents.jsonl"))(
+test(
   "paired smoke stages both sets of drafts with just 23 simulated requests and then replays offline",
   async () => {
     const { meter, inference, count } = mockRouter(23);
@@ -271,7 +270,7 @@ test("meters concurrent responses by input, blocks further HTTP requests after r
   expect(meter.report()).toMatchObject({ sent: 3, statuses: { "200": 2, "429": 1 }, costUsd: null });
 });
 
-test.skipIf(!existsSync("data/mixed-corpus/expanded/documents.jsonl"))(
+test(
   "all mixed tiers are lossless, nested and budgeted without answering questions",
   async () => {
     const seen = new Set<string>();

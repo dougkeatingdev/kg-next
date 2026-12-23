@@ -1,0 +1,2364 @@
+{
+  "mode": "offline",
+  "runtime": "1.3.13",
+  "reports": [
+    {
+      "tier": "smoke",
+      "split": "all",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 13,
+        "sections": 61,
+        "priorClaims": 3,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.00277524
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.00185016
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.00069381
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.000346905
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.0046254
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.00277524
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.00046254
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 26,
+            "indexTokens": 22737,
+            "queryTokens": 390,
+            "updateTokens": 0,
+            "approxTokens": 23127,
+            "estimatedInputUsd": 0.0030065100000000004
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.0023125999999999997
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.00046251999999999996
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.0009712919999999999
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.0009712919999999999
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.00009250400000000001
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.00048564599999999995
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 16,
+            "indexTokens": 0,
+            "queryTokens": 22662,
+            "updateTokens": 464,
+            "approxTokens": 23126,
+            "estimatedInputUsd": 0.0023125999999999997
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.00046242
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.00115605
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.00115605
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.00046242
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.0046242
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.00115605
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 13,
+            "indexTokens": 0,
+            "queryTokens": 23121,
+            "updateTokens": 0,
+            "approxTokens": 23121,
+            "estimatedInputUsd": 0.0046242
+          }
+        ],
+        "calls": 453,
+        "estimatedInputUsd": 0.037785649
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 13,
+          "p50Ms": 0.11250000000001137,
+          "p95Ms": 0.49739999999999895,
+          "p99Ms": 0.49739999999999895
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 13,
+          "expected": 13,
+          "ranking": {
+            "at1": {
+              "n": 12,
+              "recall": 0.5763888888888888,
+              "allEvidence": 0.3333333333333333,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "at2": {
+              "n": 12,
+              "recall": 0.75,
+              "allEvidence": 0.5833333333333334,
+              "mrr": 1,
+              "ndcg": 0.9032867981913646
+            },
+            "at4": {
+              "n": 12,
+              "recall": 0.8333333333333334,
+              "allEvidence": 0.6666666666666666,
+              "mrr": 1,
+              "ndcg": 0.8648930853552291
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 6,
+                "recall": 0.3194444444444444,
+                "allEvidence": 0,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 6,
+                "recall": 0.49999999999999994,
+                "allEvidence": 0.16666666666666666,
+                "mrr": 1,
+                "ndcg": 0.8065735963827292
+              },
+              "at4": {
+                "n": 6,
+                "recall": 0.6666666666666666,
+                "allEvidence": 0.3333333333333333,
+                "mrr": 1,
+                "ndcg": 0.7297861707104584
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 6,
+                "recall": 0.8333333333333334,
+                "allEvidence": 0.6666666666666666,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 6,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 6,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 1
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 13,
+            "positives": 7,
+            "accuracy": 0.5384615384615384,
+            "precision": 0.5384615384615384,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.46153846153846156,
+            "ece": 0.46153846153846156,
+            "coverage": 1,
+            "selectiveAccuracy": 0.5384615384615384
+          },
+          "abstentions": {
+            "n": 1,
+            "falseAccepts": 1
+          },
+          "deprecation": {
+            "n": 3,
+            "positives": 1,
+            "accuracy": 0.6666666666666666,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.3333333333333333,
+            "ece": 0.3333333333333333,
+            "coverage": 1,
+            "selectiveAccuracy": 0.6666666666666666
+          },
+          "expectedUpdates": 3
+        }
+      }
+    },
+    {
+      "tier": "core",
+      "split": "all",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 40,
+        "sections": 193,
+        "priorClaims": 8,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.012403439999999998
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.00826896
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.0031008599999999996
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.0015504299999999998
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.020672399999999997
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.012403439999999998
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.00206724
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 80,
+            "indexTokens": 102205,
+            "queryTokens": 1157,
+            "updateTokens": 0,
+            "approxTokens": 103362,
+            "estimatedInputUsd": 0.01343706
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.010101699999999998
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.0020203400000000002
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.004242714
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.004242714
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.000404068
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.002121357
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 48,
+            "indexTokens": 0,
+            "queryTokens": 99757,
+            "updateTokens": 1260,
+            "approxTokens": 101017,
+            "estimatedInputUsd": 0.010101699999999998
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.0020668600000000002
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.00516715
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.00516715
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.0020668600000000002
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.0206686
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.00516715
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 40,
+            "indexTokens": 0,
+            "queryTokens": 103343,
+            "updateTokens": 0,
+            "approxTokens": 103343,
+            "estimatedInputUsd": 0.0206686
+          }
+        ],
+        "calls": 1384,
+        "estimatedInputUsd": 0.168110793
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 40,
+          "p50Ms": 0.08150000000000546,
+          "p95Ms": 0.46659999999997126,
+          "p99Ms": 0.6160000000000423
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 40,
+          "expected": 40,
+          "ranking": {
+            "at1": {
+              "n": 36,
+              "recall": 0.49537037037037035,
+              "allEvidence": 0.2777777777777778,
+              "mrr": 0.8611111111111112,
+              "ndcg": 0.8611111111111112
+            },
+            "at2": {
+              "n": 36,
+              "recall": 0.6967592592592593,
+              "allEvidence": 0.4722222222222222,
+              "mrr": 0.9305555555555556,
+              "ndcg": 0.8396192884869697
+            },
+            "at4": {
+              "n": 36,
+              "recall": 0.7916666666666666,
+              "allEvidence": 0.5833333333333334,
+              "mrr": 0.9305555555555556,
+              "ndcg": 0.8070992436435686
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 18,
+                "recall": 0.2314814814814815,
+                "allEvidence": 0,
+                "mrr": 0.7222222222222222,
+                "ndcg": 0.7222222222222222
+              },
+              "at2": {
+                "n": 18,
+                "recall": 0.4305555555555556,
+                "allEvidence": 0.05555555555555555,
+                "mrr": 0.8611111111111112,
+                "ndcg": 0.6792385769739399
+              },
+              "at4": {
+                "n": 18,
+                "recall": 0.5833333333333334,
+                "allEvidence": 0.16666666666666666,
+                "mrr": 0.8611111111111112,
+                "ndcg": 0.6141984872871371
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 18,
+                "recall": 0.7592592592592593,
+                "allEvidence": 0.5555555555555556,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 18,
+                "recall": 0.9629629629629629,
+                "allEvidence": 0.8888888888888888,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 18,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 1
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 40,
+            "positives": 19,
+            "accuracy": 0.475,
+            "precision": 0.475,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.525,
+            "ece": 0.525,
+            "coverage": 1,
+            "selectiveAccuracy": 0.475
+          },
+          "abstentions": {
+            "n": 4,
+            "falseAccepts": 4
+          },
+          "deprecation": {
+            "n": 8,
+            "positives": 3,
+            "accuracy": 0.625,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.375,
+            "ece": 0.375,
+            "coverage": 1,
+            "selectiveAccuracy": 0.625
+          },
+          "expectedUpdates": 8
+        }
+      }
+    },
+    {
+      "tier": "core",
+      "split": "new",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 27,
+        "sections": 132,
+        "priorClaims": 5,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.009628199999999998
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.0064188000000000005
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.0024070499999999996
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.0012035249999999998
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.016047
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.009628199999999998
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.0016047000000000001
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 54,
+            "indexTokens": 79468,
+            "queryTokens": 767,
+            "updateTokens": 0,
+            "approxTokens": 80235,
+            "estimatedInputUsd": 0.01043055
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.007789099999999999
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.00155782
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.0032714219999999995
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.0032714219999999995
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.000311564
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.0016357109999999998
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 32,
+            "indexTokens": 0,
+            "queryTokens": 77095,
+            "updateTokens": 796,
+            "approxTokens": 77891,
+            "estimatedInputUsd": 0.007789099999999999
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.0016044400000000002
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.004011099999999999
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.004011099999999999
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.0016044400000000002
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.016044399999999997
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.004011099999999999
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 27,
+            "indexTokens": 0,
+            "queryTokens": 80222,
+            "updateTokens": 0,
+            "approxTokens": 80222,
+            "estimatedInputUsd": 0.016044399999999997
+          }
+        ],
+        "calls": 931,
+        "estimatedInputUsd": 0.13032514399999998
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 27,
+          "p50Ms": 0.08030000000002246,
+          "p95Ms": 0.580600000000004,
+          "p99Ms": 0.6067999999999643
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 27,
+          "expected": 27,
+          "ranking": {
+            "at1": {
+              "n": 24,
+              "recall": 0.45486111111111116,
+              "allEvidence": 0.25,
+              "mrr": 0.7916666666666666,
+              "ndcg": 0.7916666666666666
+            },
+            "at2": {
+              "n": 24,
+              "recall": 0.6701388888888888,
+              "allEvidence": 0.4166666666666667,
+              "mrr": 0.8958333333333334,
+              "ndcg": 0.8077855336347725
+            },
+            "at4": {
+              "n": 24,
+              "recall": 0.7708333333333334,
+              "allEvidence": 0.5416666666666666,
+              "mrr": 0.8958333333333334,
+              "ndcg": 0.7782023227877382
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 12,
+                "recall": 0.1875,
+                "allEvidence": 0,
+                "mrr": 0.5833333333333334,
+                "ndcg": 0.5833333333333334
+              },
+              "at2": {
+                "n": 12,
+                "recall": 0.39583333333333326,
+                "allEvidence": 0,
+                "mrr": 0.7916666666666666,
+                "ndcg": 0.6155710672695451
+              },
+              "at4": {
+                "n": 12,
+                "recall": 0.5416666666666666,
+                "allEvidence": 0.08333333333333333,
+                "mrr": 0.7916666666666666,
+                "ndcg": 0.5564046455754764
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 12,
+                "recall": 0.7222222222222222,
+                "allEvidence": 0.5,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 12,
+                "recall": 0.9444444444444445,
+                "allEvidence": 0.8333333333333334,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 12,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 1
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 27,
+            "positives": 12,
+            "accuracy": 0.4444444444444444,
+            "precision": 0.4444444444444444,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.5555555555555556,
+            "ece": 0.5555555555555556,
+            "coverage": 1,
+            "selectiveAccuracy": 0.4444444444444444
+          },
+          "abstentions": {
+            "n": 3,
+            "falseAccepts": 3
+          },
+          "deprecation": {
+            "n": 5,
+            "positives": 2,
+            "accuracy": 0.6,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.4,
+            "ece": 0.4,
+            "coverage": 1,
+            "selectiveAccuracy": 0.6
+          },
+          "expectedUpdates": 5
+        }
+      }
+    },
+    {
+      "tier": "expanded",
+      "split": "all",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 68,
+        "sections": 327,
+        "priorClaims": 16,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.023184959999999998
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.015456639999999999
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.005796239999999999
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.0028981199999999997
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.0386416
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.023184959999999998
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.0038641599999999997
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 136,
+            "indexTokens": 191195,
+            "queryTokens": 2013,
+            "updateTokens": 0,
+            "approxTokens": 193208,
+            "estimatedInputUsd": 0.02511704
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.018624199999999997
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.00372484
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.007822164
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.007822164
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.0007449679999999999
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.003911082
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 84,
+            "indexTokens": 0,
+            "queryTokens": 183579,
+            "updateTokens": 2663,
+            "approxTokens": 186242,
+            "estimatedInputUsd": 0.018624199999999997
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.00386358
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.00965895
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.00965895
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.00386358
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.0386358
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.00965895
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 68,
+            "indexTokens": 0,
+            "queryTokens": 193179,
+            "updateTokens": 0,
+            "approxTokens": 193179,
+            "estimatedInputUsd": 0.0386358
+          }
+        ],
+        "calls": 2372,
+        "estimatedInputUsd": 0.313392948
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 68,
+          "p50Ms": 0.08360000000004675,
+          "p95Ms": 0.5633000000000266,
+          "p99Ms": 2.3947000000000003
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 68,
+          "expected": 68,
+          "ranking": {
+            "at1": {
+              "n": 60,
+              "recall": 0.5027777777777777,
+              "allEvidence": 0.26666666666666666,
+              "mrr": 0.9,
+              "ndcg": 0.9
+            },
+            "at2": {
+              "n": 60,
+              "recall": 0.7083333333333334,
+              "allEvidence": 0.48333333333333334,
+              "mrr": 0.95,
+              "ndcg": 0.8613147192765458
+            },
+            "at4": {
+              "n": 60,
+              "recall": 0.8222222222222223,
+              "allEvidence": 0.6333333333333333,
+              "mrr": 0.95,
+              "ndcg": 0.8367437578149334
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 30,
+                "recall": 0.25555555555555554,
+                "allEvidence": 0,
+                "mrr": 0.8,
+                "ndcg": 0.8
+              },
+              "at2": {
+                "n": 30,
+                "recall": 0.45,
+                "allEvidence": 0.06666666666666667,
+                "mrr": 0.9,
+                "ndcg": 0.7226294385530918
+              },
+              "at4": {
+                "n": 30,
+                "recall": 0.6444444444444445,
+                "allEvidence": 0.26666666666666666,
+                "mrr": 0.9,
+                "ndcg": 0.6745719161802274
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 30,
+                "recall": 0.75,
+                "allEvidence": 0.5333333333333333,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 30,
+                "recall": 0.9666666666666667,
+                "allEvidence": 0.9,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 30,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 0.9989155994496389
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 68,
+            "positives": 33,
+            "accuracy": 0.4852941176470588,
+            "precision": 0.4852941176470588,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.5147058823529411,
+            "ece": 0.5147058823529411,
+            "coverage": 1,
+            "selectiveAccuracy": 0.4852941176470588
+          },
+          "abstentions": {
+            "n": 8,
+            "falseAccepts": 8
+          },
+          "deprecation": {
+            "n": 16,
+            "positives": 6,
+            "accuracy": 0.625,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.375,
+            "ece": 0.375,
+            "coverage": 1,
+            "selectiveAccuracy": 0.625
+          },
+          "expectedUpdates": 16
+        }
+      }
+    },
+    {
+      "tier": "expanded",
+      "split": "new",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 28,
+        "sections": 134,
+        "priorClaims": 8,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.010781520000000001
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.00718768
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.0026953800000000003
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.0013476900000000001
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.017969199999999998
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.010781520000000001
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.00179692
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 56,
+            "indexTokens": 88990,
+            "queryTokens": 856,
+            "updateTokens": 0,
+            "approxTokens": 89846,
+            "estimatedInputUsd": 0.01167998
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0085225
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0017045
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0035794499999999996
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0035794499999999996
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.00034090000000000005
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0017897249999999998
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 36,
+            "indexTokens": 0,
+            "queryTokens": 83822,
+            "updateTokens": 1403,
+            "approxTokens": 85225,
+            "estimatedInputUsd": 0.0085225
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.0017967200000000001
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.004491799999999999
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.004491799999999999
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.0017967200000000001
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.017967199999999996
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.004491799999999999
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 28,
+            "indexTokens": 0,
+            "queryTokens": 89836,
+            "updateTokens": 0,
+            "approxTokens": 89836,
+            "estimatedInputUsd": 0.017967199999999996
+          }
+        ],
+        "calls": 988,
+        "estimatedInputUsd": 0.145282155
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 28,
+          "p50Ms": 0.1330000000000382,
+          "p95Ms": 0.5873000000000275,
+          "p99Ms": 0.6885999999999513
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 28,
+          "expected": 28,
+          "ranking": {
+            "at1": {
+              "n": 24,
+              "recall": 0.513888888888889,
+              "allEvidence": 0.25,
+              "mrr": 0.9583333333333334,
+              "ndcg": 0.9583333333333334
+            },
+            "at2": {
+              "n": 24,
+              "recall": 0.7256944444444443,
+              "allEvidence": 0.5,
+              "mrr": 0.9791666666666666,
+              "ndcg": 0.8938578654609097
+            },
+            "at4": {
+              "n": 24,
+              "recall": 0.8680555555555555,
+              "allEvidence": 0.7083333333333334,
+              "mrr": 0.9791666666666666,
+              "ndcg": 0.8812105290719804
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 12,
+                "recall": 0.2916666666666667,
+                "allEvidence": 0,
+                "mrr": 0.9166666666666666,
+                "ndcg": 0.9166666666666666
+              },
+              "at2": {
+                "n": 12,
+                "recall": 0.4791666666666667,
+                "allEvidence": 0.08333333333333333,
+                "mrr": 0.9583333333333334,
+                "ndcg": 0.7877157309218195
+              },
+              "at4": {
+                "n": 12,
+                "recall": 0.7361111111111112,
+                "allEvidence": 0.4166666666666667,
+                "mrr": 0.9583333333333334,
+                "ndcg": 0.7651320595198636
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 12,
+                "recall": 0.736111111111111,
+                "allEvidence": 0.5,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 12,
+                "recall": 0.9722222222222222,
+                "allEvidence": 0.9166666666666666,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 12,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 0.9972889986240974
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 28,
+            "positives": 14,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.5,
+            "ece": 0.5,
+            "coverage": 1,
+            "selectiveAccuracy": 0.5
+          },
+          "abstentions": {
+            "n": 4,
+            "falseAccepts": 4
+          },
+          "deprecation": {
+            "n": 8,
+            "positives": 3,
+            "accuracy": 0.625,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.375,
+            "ece": 0.375,
+            "coverage": 1,
+            "selectiveAccuracy": 0.625
+          },
+          "expectedUpdates": 8
+        }
+      }
+    },
+    {
+      "tier": "expanded",
+      "split": "strict",
+      "plan": {
+        "catalogDate": "2026-12-23",
+        "qa": 26,
+        "sections": 120,
+        "priorClaims": 8,
+        "repeat": 1,
+        "models": [
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-pro",
+            "usdPerMillionInput": 0.12,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.01056996
+          },
+          {
+            "family": "embedding",
+            "id": "cohere/embed-5-fast",
+            "usdPerMillionInput": 0.08,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.007046640000000001
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v1-4b",
+            "usdPerMillionInput": 0.03,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.00264249
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-1b",
+            "usdPerMillionInput": 0.015,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.001321245
+          },
+          {
+            "family": "embedding",
+            "id": "google/gemini-embedding-2",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.0176166
+          },
+          {
+            "family": "embedding",
+            "id": "perplexity/pplx-embed-v2-context-9b",
+            "usdPerMillionInput": 0.12,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.01056996
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-small",
+            "usdPerMillionInput": 0.02,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.0017616600000000002
+          },
+          {
+            "family": "embedding",
+            "id": "nvidia/nemotron-3.5-embed-8b:free",
+            "usdPerMillionInput": 0,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "embedding",
+            "id": "openai/text-embedding-3-large",
+            "usdPerMillionInput": 0.13,
+            "calls": 52,
+            "indexTokens": 87317,
+            "queryTokens": 766,
+            "updateTokens": 0,
+            "approxTokens": 88083,
+            "estimatedInputUsd": 0.01145079
+          },
+          {
+            "family": "decision",
+            "id": "openai/gpt-6-luna-decisions",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0084421
+          },
+          {
+            "family": "decision",
+            "id": "liquid/d1.3",
+            "usdPerMillionInput": 0.02,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0016884200000000002
+          },
+          {
+            "family": "decision",
+            "id": "microsoft/microsoft-decision-1.1",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0035456819999999997
+          },
+          {
+            "family": "decision",
+            "id": "nvidia/nemotron-3.5-decision-8b",
+            "usdPerMillionInput": 0.041999999999999996,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0035456819999999997
+          },
+          {
+            "family": "decision",
+            "id": "celeris/celeris-1.1-decision",
+            "usdPerMillionInput": 0.004,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.00033768400000000004
+          },
+          {
+            "family": "decision",
+            "id": "perplexity/pplx-decider-flash-v1.3:free",
+            "usdPerMillionInput": 0,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0
+          },
+          {
+            "family": "decision",
+            "id": "typesafe/jev-1.16",
+            "usdPerMillionInput": 0.020999999999999998,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0017728409999999998
+          },
+          {
+            "family": "decision",
+            "id": "google/gemini-decision-2",
+            "usdPerMillionInput": 0.09999999999999999,
+            "calls": 34,
+            "indexTokens": 0,
+            "queryTokens": 83018,
+            "updateTokens": 1403,
+            "approxTokens": 84421,
+            "estimatedInputUsd": 0.0084421
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3-lite",
+            "usdPerMillionInput": 0.02,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.00176148
+          },
+          {
+            "family": "rerank",
+            "id": "mongodb/rerank-3",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.0044037
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-pro",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.0044037
+          },
+          {
+            "family": "rerank",
+            "id": "cohere/rerank-5-fast",
+            "usdPerMillionInput": 0.02,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.00176148
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-0.6b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.0176148
+          },
+          {
+            "family": "rerank",
+            "id": "nvidia/nemotron-3.5-rerank-8b",
+            "usdPerMillionInput": 0.049999999999999996,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.0044037
+          },
+          {
+            "family": "rerank",
+            "id": "qwen/qwen3-reranker-8b",
+            "usdPerMillionInput": 0.19999999999999998,
+            "calls": 26,
+            "indexTokens": 0,
+            "queryTokens": 88074,
+            "updateTokens": 0,
+            "approxTokens": 88074,
+            "estimatedInputUsd": 0.0176148
+          }
+        ],
+        "calls": 922,
+        "estimatedInputUsd": 0.142717514
+      },
+      "local": {
+        "name": "BM25 / always sufficient / never deprecate",
+        "latency": {
+          "n": 26,
+          "p50Ms": 0.2357000000000653,
+          "p95Ms": 0.6540999999999713,
+          "p99Ms": 0.9220000000000255
+        },
+        "costUsd": 0,
+        "quality": {
+          "completed": 26,
+          "expected": 26,
+          "ranking": {
+            "at1": {
+              "n": 22,
+              "recall": 0.537878787878788,
+              "allEvidence": 0.2727272727272727,
+              "mrr": 0.9545454545454546,
+              "ndcg": 0.9545454545454546
+            },
+            "at2": {
+              "n": 22,
+              "recall": 0.7689393939393938,
+              "allEvidence": 0.5454545454545454,
+              "mrr": 0.9772727272727273,
+              "ndcg": 0.9193770175241327
+            },
+            "at4": {
+              "n": 22,
+              "recall": 0.9015151515151515,
+              "allEvidence": 0.7727272727272727,
+              "mrr": 0.9772727272727273,
+              "ndcg": 0.9093170471125526
+            }
+          },
+          "byDataset": {
+            "musique": {
+              "at1": {
+                "n": 10,
+                "recall": 0.3,
+                "allEvidence": 0,
+                "mrr": 0.9,
+                "ndcg": 0.9
+              },
+              "at2": {
+                "n": 10,
+                "recall": 0.525,
+                "allEvidence": 0.1,
+                "mrr": 0.95,
+                "ndcg": 0.8226294385530917
+              },
+              "at4": {
+                "n": 10,
+                "recall": 0.7833333333333334,
+                "allEvidence": 0.5,
+                "mrr": 0.95,
+                "ndcg": 0.8037507052986991
+              }
+            },
+            "longmemeval": {
+              "at1": {
+                "n": 12,
+                "recall": 0.736111111111111,
+                "allEvidence": 0.5,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at2": {
+                "n": 12,
+                "recall": 0.9722222222222222,
+                "allEvidence": 0.9166666666666666,
+                "mrr": 1,
+                "ndcg": 1
+              },
+              "at4": {
+                "n": 12,
+                "recall": 1,
+                "allEvidence": 1,
+                "mrr": 1,
+                "ndcg": 0.9972889986240974
+              }
+            }
+          },
+          "sufficiency": {
+            "n": 26,
+            "positives": 14,
+            "accuracy": 0.5384615384615384,
+            "precision": 0.5384615384615384,
+            "recall": 1,
+            "falsePositiveRate": 1,
+            "brier": 0.46153846153846156,
+            "ece": 0.46153846153846156,
+            "coverage": 1,
+            "selectiveAccuracy": 0.5384615384615384
+          },
+          "abstentions": {
+            "n": 4,
+            "falseAccepts": 4
+          },
+          "deprecation": {
+            "n": 8,
+            "positives": 3,
+            "accuracy": 0.625,
+            "precision": null,
+            "recall": 0,
+            "falsePositiveRate": 0,
+            "brier": 0.375,
+            "ece": 0.375,
+            "coverage": 1,
+            "selectiveAccuracy": 0.625
+          },
+          "expectedUpdates": 8
+        }
+      }
+    }
+  ]
+}

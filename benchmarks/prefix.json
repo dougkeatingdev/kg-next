@@ -1,0 +1,213 @@
+{
+  "seed": 731,
+  "dimensions": 1024,
+  "method": "Unfiltered exhaustive cosine. Report the fraction of full-vector top-ten results in the prefix pool across all queries, including replacements.",
+  "runs": [
+    {
+      "rows": 2500,
+      "queries": 20,
+      "changed": 50,
+      "results": [
+        {
+          "snapshot": "old",
+          "dimensions": 128,
+          "recall": {
+            "160": 0.81,
+            "256": 0.88,
+            "384": 0.94,
+            "512": 0.965
+          },
+          "minimumPoolFor98Percent": 563,
+          "minimumPoolForAll": 1793
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 256,
+          "recall": {
+            "160": 0.985,
+            "256": 0.995,
+            "384": 0.995,
+            "512": 0.995
+          },
+          "minimumPoolFor98Percent": 147,
+          "minimumPoolForAll": 595
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 512,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 73,
+          "minimumPoolForAll": 90
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 1024,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 10,
+          "minimumPoolForAll": 10
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 128,
+          "recall": {
+            "160": 0.785,
+            "256": 0.86,
+            "384": 0.925,
+            "512": 0.955
+          },
+          "minimumPoolFor98Percent": 679,
+          "minimumPoolForAll": 1797
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 256,
+          "recall": {
+            "160": 0.985,
+            "256": 0.995,
+            "384": 0.995,
+            "512": 0.995
+          },
+          "minimumPoolFor98Percent": 148,
+          "minimumPoolForAll": 586
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 512,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 68,
+          "minimumPoolForAll": 89
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 1024,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 10,
+          "minimumPoolForAll": 10
+        }
+      ]
+    },
+    {
+      "rows": 10000,
+      "queries": 10,
+      "changed": 125,
+      "results": [
+        {
+          "snapshot": "old",
+          "dimensions": 128,
+          "recall": {
+            "160": 0.48,
+            "256": 0.57,
+            "384": 0.66,
+            "512": 0.8
+          },
+          "minimumPoolFor98Percent": 1191,
+          "minimumPoolForAll": 2359
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 256,
+          "recall": {
+            "160": 0.74,
+            "256": 0.84,
+            "384": 0.92,
+            "512": 0.97
+          },
+          "minimumPoolFor98Percent": 652,
+          "minimumPoolForAll": 705
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 512,
+          "recall": {
+            "160": 0.94,
+            "256": 0.99,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 194,
+          "minimumPoolForAll": 278
+        },
+        {
+          "snapshot": "old",
+          "dimensions": 1024,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 10,
+          "minimumPoolForAll": 10
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 128,
+          "recall": {
+            "160": 0.48,
+            "256": 0.59,
+            "384": 0.68,
+            "512": 0.79
+          },
+          "minimumPoolFor98Percent": 1352,
+          "minimumPoolForAll": 3264
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 256,
+          "recall": {
+            "160": 0.76,
+            "256": 0.89,
+            "384": 0.93,
+            "512": 0.96
+          },
+          "minimumPoolFor98Percent": 655,
+          "minimumPoolForAll": 708
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 512,
+          "recall": {
+            "160": 0.93,
+            "256": 0.99,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 203,
+          "minimumPoolForAll": 277
+        },
+        {
+          "snapshot": "current",
+          "dimensions": 1024,
+          "recall": {
+            "160": 1,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          },
+          "minimumPoolFor98Percent": 10,
+          "minimumPoolForAll": 10
+        }
+      ]
+    }
+  ]
+}

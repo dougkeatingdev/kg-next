@@ -1,0 +1,936 @@
+{
+  "environment": {
+    "bun": "1.3.13",
+    "platform": "win32",
+    "arch": "x64",
+    "os": "10.0.26300",
+    "cpu": "AMD Ryzen 9 7900X 12-Core Processor            ",
+    "logicalCpus": 24,
+    "ramBytes": 67795865600,
+    "surreal": "4.1.5",
+    "storage": "surrealkv",
+    "peakRssKiB": 1505188
+  },
+  "workload": {
+    "rows": 10000,
+    "queriesPerCell": 12,
+    "dimensions": 1024,
+    "indexDimensions": 512,
+    "candidates": 320,
+    "seed": 732,
+    "clusters": 17,
+    "batch": 125,
+    "at": "2026-06-01",
+    "predicates": [
+      {
+        "tier": "all",
+        "eligible": 10000,
+        "expectedHits": 10,
+        "fraction": 1
+      },
+      {
+        "tier": "narrow",
+        "eligible": 1000,
+        "expectedHits": 10,
+        "fraction": 0.1
+      },
+      {
+        "tier": "rare",
+        "eligible": 100,
+        "expectedHits": 10,
+        "fraction": 0.01
+      },
+      {
+        "tier": "sparse",
+        "eligible": 10,
+        "expectedHits": 10,
+        "fraction": 0.001
+      }
+    ],
+    "old": 81,
+    "current": 93,
+    "changedPerRound": 125,
+    "storedVersions": 11500,
+    "method": "Serial Graph.query with rotating plan order. Each round commits and indexes replacements before current and pinned reads.",
+    "quality": "Recall denominator is min(10, eligible). Ordered agreement requires identical fact IDs in rank order. Failed pairs unscored. Native recall excludes fallbacks."
+  },
+  "setup": {
+    "publicationMs": 6990.8721000000005,
+    "indexMs": 21160.0377,
+    "readyRowsPerSecond": 355.2283059782316
+  },
+  "corrections": {
+    "batches": 12,
+    "commitMs": {
+      "p50": 169.85259999999835,
+      "p95": 200.48709999999846,
+      "p99": 200.48709999999846
+    },
+    "indexMs": {
+      "p50": 862.6866000000009,
+      "p95": 2253.377099999998,
+      "p99": 2253.377099999998
+    },
+    "committedRowsPerSecond": 733.7563944423921
+  },
+  "mixed": {
+    "elapsedMs": 56742.2552,
+    "requests": 288,
+    "failures": 0,
+    "successfulReadsPerSecond": 5.0755825439944795,
+    "correctedRowsPerSecond": 26.43532574997125
+  },
+  "results": [
+    {
+      "plan": "exact",
+      "snapshot": "current",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 1223.1443,
+        "p95": 1361.6109999999899,
+        "p99": 1361.6109999999899
+      },
+      "successfulPerSecond": 0.8533026842179005,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "current",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 115.4088999999949,
+        "p95": 129.99209999999584,
+        "p99": 129.99209999999584
+      },
+      "successfulPerSecond": 8.66209096523699,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 115.4088999999949,
+        "p95": 129.99209999999584,
+        "p99": 129.99209999999584
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "current",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "hnsw": 12
+      },
+      "latencyMs": {
+        "p50": 70.35610000000452,
+        "p95": 94.1417999999976,
+        "p99": 94.1417999999976
+      },
+      "successfulPerSecond": 14.52659286511861,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 70.35610000000452,
+        "p95": 94.1417999999976,
+        "p99": 94.1417999999976
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "current",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 143.88270000000193,
+        "p95": 178.71899999999732,
+        "p99": 178.71899999999732
+      },
+      "successfulPerSecond": 6.99003989215765,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "current",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 68.91680000000633,
+        "p95": 87.85960000000341,
+        "p99": 87.85960000000341
+      },
+      "successfulPerSecond": 14.609365650386463,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 68.91680000000633,
+        "p95": 87.85960000000341,
+        "p99": 87.85960000000341
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "current",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "hnsw": 12
+      },
+      "latencyMs": {
+        "p50": 68.57739999999467,
+        "p95": 87.13400000000547,
+        "p99": 87.13400000000547
+      },
+      "successfulPerSecond": 14.96914298288375,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 68.57739999999467,
+        "p95": 87.13400000000547,
+        "p99": 87.13400000000547
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "current",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 39.834499999997206,
+        "p95": 56.49649999999383,
+        "p99": 56.49649999999383
+      },
+      "successfulPerSecond": 23.409641612042705,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "current",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 30.464500000001863,
+        "p95": 45.11000000000058,
+        "p99": 45.11000000000058
+      },
+      "successfulPerSecond": 30.33641568170274,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 30.464500000001863,
+        "p95": 45.11000000000058,
+        "p99": 45.11000000000058
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "current",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "hnsw": 12
+      },
+      "latencyMs": {
+        "p50": 33.37729999999283,
+        "p95": 38.18800000000192,
+        "p99": 38.18800000000192
+      },
+      "successfulPerSecond": 31.751726897046673,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 33.37729999999283,
+        "p95": 38.18800000000192,
+        "p99": 38.18800000000192
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "current",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 31.827799999999115,
+        "p95": 35.513100000011036,
+        "p99": 35.513100000011036
+      },
+      "successfulPerSecond": 34.53701547805083,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "current",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 14.125800000008894,
+        "p95": 19.034899999998743,
+        "p99": 19.034899999998743
+      },
+      "successfulPerSecond": 68.38093881330465,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 14.125800000008894,
+        "p95": 19.034899999998743,
+        "p99": 19.034899999998743
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "current",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "hnsw": 12
+      },
+      "latencyMs": {
+        "p50": 13.915200000003097,
+        "p95": 19.199000000000524,
+        "p99": 19.199000000000524
+      },
+      "successfulPerSecond": 68.76266737263772,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 13.915200000003097,
+        "p95": 19.199000000000524,
+        "p99": 19.199000000000524
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "old",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 1184.0766000000003,
+        "p95": 1299.517200000002,
+        "p99": 1299.517200000002
+      },
+      "successfulPerSecond": 0.8624790891944812,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "old",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 103.55230000001029,
+        "p95": 135.21350000001257,
+        "p99": 135.21350000001257
+      },
+      "successfulPerSecond": 9.477550801844071,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 103.55230000001029,
+        "p95": 135.21350000001257,
+        "p99": 135.21350000001257
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "old",
+      "tier": "all",
+      "eligible": 10000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 96.76810000000114,
+        "p95": 121.4178000000029,
+        "p99": 121.4178000000029
+      },
+      "successfulPerSecond": 10.737804382080165,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 96.76810000000114,
+        "p95": 121.4178000000029,
+        "p99": 121.4178000000029
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "old",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 149.80780000000232,
+        "p95": 163.30659999999625,
+        "p99": 163.30659999999625
+      },
+      "successfulPerSecond": 7.110080518106728,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "old",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 63.56600000000617,
+        "p95": 86.70069999999396,
+        "p99": 86.70069999999396
+      },
+      "successfulPerSecond": 14.96814964856688,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 63.56600000000617,
+        "p95": 86.70069999999396,
+        "p99": 86.70069999999396
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "old",
+      "tier": "narrow",
+      "eligible": 1000,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 63.63549999999668,
+        "p95": 80.73820000000705,
+        "p99": 80.73820000000705
+      },
+      "successfulPerSecond": 15.764975741643417,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 63.63549999999668,
+        "p95": 80.73820000000705,
+        "p99": 80.73820000000705
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "old",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 39.53510000000824,
+        "p95": 46.8972999999969,
+        "p99": 46.8972999999969
+      },
+      "successfulPerSecond": 25.82414531763046,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "old",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 29.02599999999802,
+        "p95": 37.5341999999946,
+        "p99": 37.5341999999946
+      },
+      "successfulPerSecond": 32.81247180178406,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 29.02599999999802,
+        "p95": 37.5341999999946,
+        "p99": 37.5341999999946
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "old",
+      "tier": "rare",
+      "eligible": 100,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 28.68029999999999,
+        "p95": 38.45579999999609,
+        "p99": 38.45579999999609
+      },
+      "successfulPerSecond": 33.4572179765631,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 28.68029999999999,
+        "p95": 38.45579999999609,
+        "p99": 38.45579999999609
+      }
+    },
+    {
+      "plan": "exact",
+      "snapshot": "old",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "exact": 12
+      },
+      "latencyMs": {
+        "p50": 32.609300000003714,
+        "p95": 34.691500000000815,
+        "p99": 34.691500000000815
+      },
+      "successfulPerSecond": 33.78992913688668,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 0,
+      "nativeRecallAt10": null,
+      "nativeLatencyMs": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      }
+    },
+    {
+      "plan": "history",
+      "snapshot": "old",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 12.65350000000035,
+        "p95": 19.229999999995925,
+        "p99": 19.229999999995925
+      },
+      "successfulPerSecond": 68.55403543329338,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 12.65350000000035,
+        "p95": 19.229999999995925,
+        "p99": 19.229999999995925
+      }
+    },
+    {
+      "plan": "dual",
+      "snapshot": "old",
+      "tier": "sparse",
+      "eligible": 10,
+      "expectedHits": 10,
+      "requests": 12,
+      "failures": 0,
+      "shortResults": 0,
+      "errors": {},
+      "fallbackCount": 0,
+      "reasons": {},
+      "coverage": {
+        "complete": 12
+      },
+      "used": {
+        "diskann": 12
+      },
+      "latencyMs": {
+        "p50": 13.183499999999185,
+        "p95": 17.06840000000375,
+        "p99": 17.06840000000375
+      },
+      "successfulPerSecond": 75.10505319315551,
+      "scored": 12,
+      "recallAt10": 1,
+      "orderedAgreementAt10": 1,
+      "nativeScored": 12,
+      "nativeRecallAt10": 1,
+      "nativeLatencyMs": {
+        "p50": 13.183499999999185,
+        "p95": 17.06840000000375,
+        "p99": 17.06840000000375
+      }
+    }
+  ],
+  "disk": {
+    "logicalFileBytesBeforeClose": 448992854
+  },
+  "plansUsed": {
+    "live": [
+      "KnnScan [ctx: Db] [index: ranked, k: 320, ef: 320, dimension: 512, predicate: vt > $from]"
+    ],
+    "history": [
+      "KnnScan [ctx: Db] [index: ranked, k: 320, ef: 320, dimension: 512, predicate: vt > $from]"
+    ]
+  }
+}

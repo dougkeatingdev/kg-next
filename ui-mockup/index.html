@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorer · kg-next</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="controls.css">
+  <script defer src="icons.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="details.js"></script>
+  <script defer src="workflows.js"></script>
+  <script defer src="controls.js"></script>
+</head>
+<body>
+  <header class="top">
+    <button class="brand" data-action="home" aria-label="kg-next home">
+      <svg width="33" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none">
+        <path d="M6 10 17 4l11 6v13L17 30 6 23Z M6 10l11 7 11-7M17 17v13" stroke="currentColor" stroke-width="3.1" stroke-linejoin="round"/>
+        <g fill="currentColor"><circle cx="6" cy="10" r="4.3"/><circle cx="17" cy="4.5" r="3.9"/><circle cx="28" cy="10" r="4.3"/><circle cx="6" cy="23" r="3.9"/><circle cx="28" cy="23" r="3.9"/><circle cx="17" cy="29.5" r="4"/><circle cx="17" cy="17" r="4.6"/></g>
+      </svg>
+      kg-next
+    </button>
+    <span class="divider"></span>
+    <nav aria-label="Workspace" id="nav"></nav>
+    <div class="account">
+      <button class="btn primary" data-action="add" aria-label="Add source" title="Add source"><i data-icon="plus"></i><span>Add source</span></button>
+      <span class="divider"></span>
+      <button class="icon-btn" data-action="help" aria-label="Guide and shortcuts" title="Guide and shortcuts"><i data-icon="help"></i></button>
+      <button class="avatar" aria-label="Workspace options" data-action="account">DK</button>
+    </div>
+  </header>
+  <main id="explorer">
+    <div class="toolbar">
+      <div class="search">
+        <i data-icon="search"></i>
+        <input id="search" aria-label="Search entities or relationships" placeholder="Search entities or relationships..." autocomplete="off" spellcheck="false">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <button class="btn" id="filters" data-action="filters" aria-label="Filters" title="Filters"><i data-icon="filter"></i><span>Filters</span></button>
+      <button class="btn" id="findPath" data-action="path" aria-label="Find path" title="Find path"><i data-icon="route"></i><span>Find path</span></button>
+      <div class="coordinates">
+        <button class="btn coord" id="valid" data-action="date"></button>
+        <button class="btn coord" id="known" data-action="revision"></button>
+        <button class="btn" data-action="compare" aria-label="Compare revisions" title="Compare revisions"><i data-icon="compare"></i><span>Compare</span></button>
+      </div>
+    </div>
+    <div class="workspace">
+      <section id="visual" aria-label="Graph explorer">
+        <div id="canvas">
+          <div id="canvasBar">
+            <div class="switch floater">
+              <button data-action="graph"><i data-icon="graph"></i>Graph</button>
+              <button data-action="table"><i data-icon="table"></i>Table</button>
+            </div>
+            <span id="counts"></span>
+            <div class="floater controls">
+              <button class="icon-btn" data-action="display" title="Display settings" aria-label="Display settings"><i data-icon="layers"></i></button>
+              <span class="divider"></span>
+              <button class="icon-btn" data-action="expand" id="expand" title="Expand canvas" aria-label="Expand canvas"><i data-icon="expand"></i></button>
+            </div>
+          </div>
+          <div id="scene" aria-label="Interactive network">
+            <div id="world">
+              <svg id="links" xmlns="http://www.w3.org/2000/svg" aria-label="Relationships"></svg>
+              <div id="nodes"></div>
+            </div>
+          </div>
+          <div id="tableView" hidden></div>
+          <div id="routeBanner" hidden></div>
+          <div id="empty" hidden></div>
+          <div id="canvasFoot">
+            <div class="floater controls">
+              <button class="icon-btn" data-action="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+              <button id="zoom" data-action="zoomReset" title="Reset zoom">100%</button>
+              <button class="icon-btn" data-action="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+              <span class="divider"></span>
+              <button class="icon-btn" data-action="fit" title="Fit and reset layout" aria-label="Fit and reset layout"><i data-icon="fit"></i></button>
+            </div>
+            <div id="legend" aria-label="Entity types"></div>
+          </div>
+        </div>
+        <section class="time" aria-label="Valid time playback">
+          <div class="time-head">
+            <i data-icon="timeline"></i><strong>Timeline</strong>
+            <span class="divider"></span>
+            <div class="playback">
+              <button class="icon-btn" data-action="prev" title="Previous month" aria-label="Previous month"><i data-icon="back"></i></button>
+              <button class="icon-btn" id="play" data-action="play" title="Play timeline" aria-label="Play timeline"><i data-icon="play"></i></button>
+              <button class="icon-btn" data-action="next" title="Next month" aria-label="Next month"><i data-icon="forward"></i></button>
+            </div>
+            <button class="period" data-action="period" id="period"></button>
+            <button class="icon-btn" id="collapse" data-action="collapse" aria-label="Collapse timeline" title="Collapse timeline"><i data-icon="down"></i></button>
+          </div>
+          <div class="track">
+            <div id="ruler"></div>
+            <div class="axis"></div><div class="cursor"></div><output id="dateFlag"></output>
+            <input type="range" id="scrub" min="0" aria-label="Valid date">
+          </div>
+        </section>
+      </section>
+      <aside id="inspector" aria-label="Details"></aside>
+    </div>
+  </main>
+  <main id="page" hidden></main>
+  <div id="popover" hidden></div>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

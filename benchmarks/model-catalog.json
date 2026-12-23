@@ -1,0 +1,154 @@
+{
+  "checked": "2026-12-23",
+  "sources": [
+    "https://openrouter.ai/api/v1/embeddings/models",
+    "https://openrouter.ai/api/v1/models?output_modalities=decisions",
+    "https://openrouter.ai/api/v1/models?output_modalities=rerank"
+  ],
+  "models": [
+    {
+      "family": "embedding",
+      "id": "cohere/embed-5-pro",
+      "context": 128000,
+      "usdPerMillionInput": 0.12
+    },
+    {
+      "family": "embedding",
+      "id": "cohere/embed-5-fast",
+      "context": 128000,
+      "usdPerMillionInput": 0.08
+    },
+    {
+      "family": "embedding",
+      "id": "perplexity/pplx-embed-v1-4b",
+      "context": 32000,
+      "usdPerMillionInput": 0.03
+    },
+    {
+      "family": "embedding",
+      "id": "nvidia/nemotron-3.5-embed-1b",
+      "context": 32768,
+      "usdPerMillionInput": 0.015
+    },
+    {
+      "family": "embedding",
+      "id": "google/gemini-embedding-2",
+      "context": 8192,
+      "usdPerMillionInput": 0.19999999999999998
+    },
+    {
+      "family": "embedding",
+      "id": "perplexity/pplx-embed-v2-context-9b",
+      "context": 32000,
+      "usdPerMillionInput": 0.12
+    },
+    {
+      "family": "embedding",
+      "id": "openai/text-embedding-3-small",
+      "context": 8192,
+      "usdPerMillionInput": 0.02
+    },
+    {
+      "family": "embedding",
+      "id": "nvidia/nemotron-3.5-embed-8b:free",
+      "context": 32768,
+      "usdPerMillionInput": 0
+    },
+    {
+      "family": "embedding",
+      "id": "openai/text-embedding-3-large",
+      "context": 8192,
+      "usdPerMillionInput": 0.13
+    },
+    {
+      "family": "decision",
+      "id": "openai/gpt-6-luna-decisions",
+      "context": 1050000,
+      "usdPerMillionInput": 0.09999999999999999
+    },
+    {
+      "family": "decision",
+      "id": "liquid/d1.3",
+      "context": 65536,
+      "usdPerMillionInput": 0.02
+    },
+    {
+      "family": "decision",
+      "id": "microsoft/microsoft-decision-1.1",
+      "context": 32768,
+      "usdPerMillionInput": 0.041999999999999996
+    },
+    {
+      "family": "decision",
+      "id": "nvidia/nemotron-3.5-decision-8b",
+      "context": 131072,
+      "usdPerMillionInput": 0.041999999999999996
+    },
+    {
+      "family": "decision",
+      "id": "celeris/celeris-1.1-decision",
+      "context": 131072,
+      "usdPerMillionInput": 0.004
+    },
+    {
+      "family": "decision",
+      "id": "perplexity/pplx-decider-flash-v1.3:free",
+      "context": 262144,
+      "usdPerMillionInput": 0
+    },
+    {
+      "family": "decision",
+      "id": "typesafe/jev-1.16",
+      "context": 262144,
+      "usdPerMillionInput": 0.020999999999999998
+    },
+    {
+      "family": "decision",
+      "id": "google/gemini-decision-2",
+      "context": 262144,
+      "usdPerMillionInput": 0.09999999999999999
+    },
+    {
+      "family": "rerank",
+      "id": "mongodb/rerank-3-lite",
+      "context": 32000,
+      "usdPerMillionInput": 0.02
+    },
+    {
+      "family": "rerank",
+      "id": "mongodb/rerank-3",
+      "context": 32000,
+      "usdPerMillionInput": 0.049999999999999996
+    },
+    {
+      "family": "rerank",
+      "id": "cohere/rerank-5-pro",
+      "context": 32768,
+      "usdPerMillionInput": 0.049999999999999996
+    },
+    {
+      "family": "rerank",
+      "id": "cohere/rerank-5-fast",
+      "context": 32768,
+      "usdPerMillionInput": 0.02
+    },
+    {
+      "family": "rerank",
+      "id": "qwen/qwen3-reranker-0.6b",
+      "context": 32768,
+      "usdPerMillionInput": 0.19999999999999998
+    },
+    {
+      "family": "rerank",
+      "id": "nvidia/nemotron-3.5-rerank-8b",
+      "context": 32768,
+      "usdPerMillionInput": 0.049999999999999996
+    },
+    {
+      "family": "rerank",
+      "id": "qwen/qwen3-reranker-8b",
+      "context": 40960,
+      "usdPerMillionInput": 0.19999999999999998
+    }
+  ]
+}

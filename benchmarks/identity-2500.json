@@ -1,0 +1,754 @@
+{
+  "runtime": {
+    "bun": "1.3.13",
+    "engine": "4.1.5",
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 7900X 12-Core Processor            "
+  },
+  "rows": 2500,
+  "queries": 12,
+  "seed": 1703,
+  "dimensions": 1024,
+  "indexDimensions": 512,
+  "candidates": 320,
+  "changed": 50,
+  "groupSize": 100,
+  "before": 22,
+  "after": 23,
+  "results": [
+    {
+      "k": 22,
+      "subject": null,
+      "plan": "exact",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 368.7562999999991,
+        "p95": 435.96349999999984
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 2500,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": null,
+      "plan": "history",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 104.35829999999987,
+        "p95": 119.75939999999991
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 320,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": null,
+      "plan": "history",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 71.80249999999978,
+        "p95": 148.1867999999995
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 173.33333333333334,
+      "meanPasses": 1.0833333333333333,
+      "expansions": {
+        "boundary": 1
+      },
+      "meanReconciled": 186.66666666666666,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": null,
+      "plan": "dual",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 93.81950000000052,
+        "p95": 103.73409999999967
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 320,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": null,
+      "plan": "dual",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 67.99110000000019,
+        "p95": 150.3708999999999
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 173.33333333333334,
+      "meanPasses": 1.0833333333333333,
+      "expansions": {
+        "boundary": 1
+      },
+      "meanReconciled": 186.66666666666666,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": "person0",
+      "plan": "exact",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 17.40599999999904,
+        "p95": 28.318599999998696
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": "person0",
+      "plan": "history",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 27.400400000000445,
+        "p95": 35.83009999999922
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": "person0",
+      "plan": "history",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 16.502300000000105,
+        "p95": 19.615700000000288
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {
+        "small-subject": 12
+      },
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": "person0",
+      "plan": "dual",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 27.357300000001487,
+        "p95": 32.94960000000174
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 22,
+      "subject": "person0",
+      "plan": "dual",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 17.6887999999999,
+        "p95": 25.379399999999805
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {
+        "small-subject": 12
+      },
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": null,
+      "plan": "exact",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 295.8349999999991,
+        "p95": 328.97190000000046
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 2500,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": null,
+      "plan": "history",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 78.86899999999878,
+        "p95": 97.70829999999842
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 320,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": null,
+      "plan": "history",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 56.346699999998236,
+        "p95": 117.5010000000002
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 173.33333333333334,
+      "meanPasses": 1.0833333333333333,
+      "expansions": {
+        "boundary": 1
+      },
+      "meanReconciled": 186.66666666666666,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": null,
+      "plan": "dual",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 60.01540000000023,
+        "p95": 69.55500000000029
+      },
+      "surfaces": {
+        "hnsw": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 320,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": null,
+      "plan": "dual",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 40.50930000000153,
+        "p95": 101.79009999999835
+      },
+      "surfaces": {
+        "hnsw": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 173.33333333333334,
+      "meanPasses": 1.0833333333333333,
+      "expansions": {
+        "boundary": 1
+      },
+      "meanReconciled": 186.66666666666666,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": "person0",
+      "plan": "exact",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 16.68819999999687,
+        "p95": 20.516100000000733
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": "person0",
+      "plan": "history",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 28.20480000000316,
+        "p95": 30.97780000000057
+      },
+      "surfaces": {
+        "diskann": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": "person0",
+      "plan": "history",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 18.062200000000303,
+        "p95": 20.21600000000035
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {
+        "small-subject": 12
+      },
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": "person0",
+      "plan": "dual",
+      "budget": "fixed",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 29.04950000000099,
+        "p95": 34.059000000001106
+      },
+      "surfaces": {
+        "hnsw": 12
+      },
+      "routes": {},
+      "fallbacks": {},
+      "meanPool": 320,
+      "meanPasses": 1,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    },
+    {
+      "k": 23,
+      "subject": "person0",
+      "plan": "dual",
+      "budget": "adaptive",
+      "recallAt10": 1,
+      "recallByQuery": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "latencyMs": {
+        "p50": 18.389900000001944,
+        "p95": 24.982899999999063
+      },
+      "surfaces": {
+        "exact": 12
+      },
+      "routes": {
+        "small-subject": 12
+      },
+      "fallbacks": {},
+      "meanPool": null,
+      "meanPasses": null,
+      "expansions": {},
+      "meanReconciled": 100,
+      "evidenceChecked": 120,
+      "exactEvidenceMatched": 120
+    }
+  ]
+}

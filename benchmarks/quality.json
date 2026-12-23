@@ -1,0 +1,843 @@
+{
+  "dataset": "Synthetic micro-corpus with handcrafted binary relevance labels and local hashed synonym vectors",
+  "metrics": "Macro means over answerable cases. MRR is measured within 50 returned ranks.",
+  "caveat": "Nonempty lists count retrieved candidates. Dense search has no abstention threshold.",
+  "results": [
+    {
+      "plan": "exact",
+      "semantic": "off",
+      "Recall@50": 0.625,
+      "nDCG@10": 0.625,
+      "MRR": 0.625,
+      "answerable": [
+        {
+          "query": "Mill",
+          "k": 2,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 1,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 1,
+          "first": "Mill owner Birch",
+          "relevant": [
+            "Mill owner Birch"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-07-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 1,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "car",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 2,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "automobile",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "hospital doctor",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Juniper specialty clinic physician"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "battery",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Rose product cell"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "Cobalt",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public",
+            "staff"
+          ],
+          "used": "exact",
+          "returned": 1,
+          "first": "Cobalt product turbine",
+          "relevant": [
+            "Cobalt product turbine"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        }
+      ],
+      "unanswerable": {
+        "nonEmpty": 0,
+        "cases": [
+          {
+            "query": "Cobalt",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "exact",
+            "returned": 0,
+            "first": null
+          },
+          {
+            "query": "quasar",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "exact",
+            "returned": 0,
+            "first": null
+          }
+        ]
+      }
+    },
+    {
+      "plan": "exact",
+      "semantic": "strict",
+      "Recall@50": 1,
+      "nDCG@10": 1,
+      "MRR": 1,
+      "answerable": [
+        {
+          "query": "Mill",
+          "k": 2,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Mill owner Birch",
+          "relevant": [
+            "Mill owner Birch"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-07-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "car",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "automobile",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "hospital doctor",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Juniper specialty clinic physician",
+          "relevant": [
+            "Juniper specialty clinic physician"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "battery",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Rose product cell",
+          "relevant": [
+            "Rose product cell"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Cobalt",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public",
+            "staff"
+          ],
+          "used": "exact",
+          "returned": 50,
+          "first": "Cobalt product turbine",
+          "relevant": [
+            "Cobalt product turbine"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        }
+      ],
+      "unanswerable": {
+        "nonEmpty": 2,
+        "cases": [
+          {
+            "query": "Cobalt",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "exact",
+            "returned": 50,
+            "first": "Plant50 product component50"
+          },
+          {
+            "query": "quasar",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "exact",
+            "returned": 50,
+            "first": "Plant13 product component13"
+          }
+        ]
+      }
+    },
+    {
+      "plan": "dual",
+      "semantic": "off",
+      "Recall@50": 0.625,
+      "nDCG@10": 0.625,
+      "MRR": 0.625,
+      "answerable": [
+        {
+          "query": "Mill",
+          "k": 2,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 1,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 1,
+          "first": "Mill owner Birch",
+          "relevant": [
+            "Mill owner Birch"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-07-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 1,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "car",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 2,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "automobile",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "hospital doctor",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Juniper specialty clinic physician"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "battery",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "lexical",
+          "returned": 0,
+          "first": null,
+          "relevant": [
+            "Rose product cell"
+          ],
+          "recall": 0,
+          "ndcg": 0,
+          "reciprocalRank": 0
+        },
+        {
+          "query": "Cobalt",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public",
+            "staff"
+          ],
+          "used": "lexical",
+          "returned": 1,
+          "first": "Cobalt product turbine",
+          "relevant": [
+            "Cobalt product turbine"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        }
+      ],
+      "unanswerable": {
+        "nonEmpty": 0,
+        "cases": [
+          {
+            "query": "Cobalt",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "lexical",
+            "returned": 0,
+            "first": null
+          },
+          {
+            "query": "quasar",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "lexical",
+            "returned": 0,
+            "first": null
+          }
+        ]
+      }
+    },
+    {
+      "plan": "dual",
+      "semantic": "strict",
+      "Recall@50": 1,
+      "nDCG@10": 1,
+      "MRR": 1,
+      "answerable": [
+        {
+          "query": "Mill",
+          "k": 2,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "diskann",
+          "returned": 50,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Mill owner Birch",
+          "relevant": [
+            "Mill owner Birch"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Mill",
+          "k": 4,
+          "at": "2026-07-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Mill owner Atlas",
+          "relevant": [
+            "Mill owner Atlas"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "car",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "automobile",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Ocean product car",
+          "relevant": [
+            "Lime product car",
+            "Ocean product car"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "hospital doctor",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Juniper specialty clinic physician",
+          "relevant": [
+            "Juniper specialty clinic physician"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "battery",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Rose product cell",
+          "relevant": [
+            "Rose product cell"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        },
+        {
+          "query": "Cobalt",
+          "k": 4,
+          "at": "2026-05-01",
+          "scopes": [
+            "public",
+            "staff"
+          ],
+          "used": "hnsw",
+          "returned": 50,
+          "first": "Cobalt product turbine",
+          "relevant": [
+            "Cobalt product turbine"
+          ],
+          "recall": 1,
+          "ndcg": 1,
+          "reciprocalRank": 1
+        }
+      ],
+      "unanswerable": {
+        "nonEmpty": 2,
+        "cases": [
+          {
+            "query": "Cobalt",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "hnsw",
+            "returned": 50,
+            "first": "Plant50 product component50"
+          },
+          {
+            "query": "quasar",
+            "k": 4,
+            "at": "2026-05-01",
+            "scopes": [
+              "public"
+            ],
+            "used": "hnsw",
+            "returned": 50,
+            "first": "Plant13 product component13"
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "k": 2,
+      "at": "2026-05-01",
+      "end": "North",
+      "expected": true,
+      "proofs": [
+        {
+          "from": 1777593600000,
+          "to": 1777680000000,
+          "disputed": false,
+          "id": "2e04888e-0cdf-44f7-965b-2dee5ae66ac3",
+          "fact": "574fd639f30bcfe3188dfa3bc683b61ab02c9bfd362ca19bd89296d15297ba95",
+          "subject": "Mill",
+          "predicate": "owner",
+          "value": {
+            "entity": "Atlas"
+          },
+          "qualifiers": {},
+          "negative": false,
+          "scope": "public",
+          "evidence": [
+            {
+              "observation": "068f9058e92f86ffb57dbdfa27489a286371de41608c1783d2316cc340c43d9c",
+              "source": "fixture1",
+              "revision": "1",
+              "digest": "367802ead510c80ca9887375da966c06bdadc83a5c5aa1094ff55b04f20facf9",
+              "start": 0,
+              "end": 16,
+              "quote": "Mill owner Atlas"
+            }
+          ]
+        },
+        {
+          "from": 1777593600000,
+          "to": 1777680000000,
+          "disputed": false,
+          "id": "41e259c8-475c-4581-aec9-806d4387c407",
+          "fact": "b8496a390bc08c3fafbe299e4b7407a7c77a7f2d95efb4bced659591d6e9bb8d",
+          "subject": "Atlas",
+          "predicate": "region",
+          "value": {
+            "entity": "North"
+          },
+          "qualifiers": {},
+          "negative": false,
+          "scope": "public",
+          "evidence": [
+            {
+              "observation": "90d385accb76095eeeb4990209c0af5842553c6a666518e4d94ac7e2c4c46a18",
+              "source": "fixture1",
+              "revision": "1",
+              "digest": "367802ead510c80ca9887375da966c06bdadc83a5c5aa1094ff55b04f20facf9",
+              "start": 17,
+              "end": 35,
+              "quote": "Atlas region North"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "at": "2026-05-01",
+      "end": "South",
+      "expected": false,
+      "proofs": []
+    },
+    {
+      "k": 4,
+      "at": "2026-05-01",
+      "end": "North",
+      "expected": false,
+      "proofs": []
+    },
+    {
+      "k": 4,
+      "at": "2026-05-01",
+      "end": "South",
+      "expected": true,
+      "proofs": [
+        {
+          "from": 1777593600000,
+          "to": 1777680000000,
+          "disputed": false,
+          "id": "2cdc23c5-89cd-4fe2-9f35-0586cee40c3b",
+          "fact": "02f09385f25b139aa8d25493d050a664bd9f5a1ec68479f801a6eb0ef2bf10db",
+          "subject": "Mill",
+          "predicate": "owner",
+          "value": {
+            "entity": "Birch"
+          },
+          "qualifiers": {},
+          "negative": false,
+          "scope": "public",
+          "evidence": [
+            {
+              "observation": "8bb9b0495e9ae65659170df410cd54102f48156fd5296fb486d1170c0aaf56b1",
+              "source": "fixture2",
+              "revision": "1",
+              "digest": "b82b9efa6195615fe37b6a4729b7157671d1b6cb15237bb774b3c3f0cc5242a6",
+              "start": 0,
+              "end": 16,
+              "quote": "Mill owner Birch"
+            }
+          ]
+        },
+        {
+          "from": 1777593600000,
+          "to": 1777680000000,
+          "disputed": false,
+          "id": "d1d35681-ac41-4366-a0b9-d439b2c5f467",
+          "fact": "a2a364ff74fe53d160ddfffeae9be87444c782c0218793527b4aeb7e31c1a4de",
+          "subject": "Birch",
+          "predicate": "region",
+          "value": {
+            "entity": "South"
+          },
+          "qualifiers": {},
+          "negative": false,
+          "scope": "public",
+          "evidence": [
+            {
+              "observation": "eb0db76aec9dffc81ec0de956bb0b929bc7e5bd5613bc53ffa8f1ac3613ed848",
+              "source": "fixture1",
+              "revision": "1",
+              "digest": "367802ead510c80ca9887375da966c06bdadc83a5c5aa1094ff55b04f20facf9",
+              "start": 36,
+              "end": 54,
+              "quote": "Birch region South"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
